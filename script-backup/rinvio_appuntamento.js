@@ -4,11 +4,12 @@
  */
 
 // === CONFIGURAZIONE ===
-const INFO_RECORD_ID = "recZqxq5Uji0ZTO5z";   
+const INFO_RECORD_ID = "recZqxq5Uji0ZTO5z";
 const WORKER_URL = "https://apertura-scheda.notifichegielvi.workers.dev/api/prebooking/rinvio";
 const infoTable = base.getTable("KeapAPIVars")
-const infoRecord = await infoTable.selectRecordAsync(INFO_RECORD_ID)
-const CENTRO = infoRecord?.getCellValue("Centro") || "Arzano"; // Cambia in base alla base Airtable
+const infoQuery = await infoTable.selectRecordsAsync({ fields: ["Centro"] });
+const infoRecord = infoQuery.records.find(r => r.id === INFO_RECORD_ID) || null;
+const CENTRO = infoRecord?.getCellValueAsString("Centro") || "Arzano";
 
 // === INIZIO SCRIPT ===
 const appuntamentiTable = base.getTable("Appuntamenti");
@@ -180,7 +181,6 @@ if (result.appuntamentoNuovo) {
         "KeapID": result.appuntamentoNuovo.keapId,
         "NumAptKeap": result.appuntamentoNuovo.numeroAppuntamento,
         "Promozione" : isPromozione,
-        // ✅ Aggiungi prezzo promozione solo se promozione attiva
         ...(isPromozione && { "Prezzo promozione": prezzoPromozionale }),
         "Prepagato": isPrepagato,
         "Presente": false,
@@ -214,4 +214,3 @@ if (result.appuntamentoNuovo) {
     output.markdown(`**Nuovo Keap ID:** ${result.appuntamentoNuovo.keapId}`);
     output.markdown(`**Numero Slot:** ${result.appuntamentoNuovo.numeroAppuntamento}`);
 }
-

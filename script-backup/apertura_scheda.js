@@ -3,11 +3,12 @@
  * Raccoglie dati e chiama il Worker Cloudflare
  */
 // === CONFIGURAZIONE ===
-const INFO_RECORD_ID = "recZqxq5Uji0ZTO5z";   
-const WORKER_URL = "https://apertura-scheda.notifichegielvi.workers.dev/api/prebooking";
+const INFO_RECORD_ID = "recZqxq5Uji0ZTO5z";
+const WORKER_URL = "https://apertura-scheda.notifichegielvi.workers.dev/api/prebooking/apertura";
 const infoTable = base.getTable("KeapAPIVars")
-const infoRecord = await infoTable.selectRecordAsync(INFO_RECORD_ID)
-const CENTRO = infoRecord?.getCellValue("Centro") || "Arzano"; // Cambia in base alla base Airtable
+const infoQuery = await infoTable.selectRecordsAsync({ fields: ["Centro"] });
+const infoRecord = infoQuery.records.find(r => r.id === INFO_RECORD_ID) || null;
+const CENTRO = infoRecord?.getCellValueAsString("Centro") || "Arzano";
 
 // === INIZIO SCRIPT ===
 const prebookingTable = base.getTable("Prebooking");
@@ -226,4 +227,3 @@ for (let msg of result.messages) {
 if (appuntamentoData && result.appuntamento) {
     output.markdown(`**Incasso previsto:** €${result.appuntamento.incassoPrevisto || 0}`);
 }
-
