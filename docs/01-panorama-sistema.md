@@ -115,9 +115,9 @@ Come **workaround**, il sistema implementa 5 "slot" numerati (A1-A5), ognuno con
 
 | Centro | Instance ID SendApp |
 |--------|-------------------|
-| Portici | `67F7E1DA0EF73` |
+| Portici | `6B2140F6881F0` |
 | Arzano | `67EFB424D2353` |
-| Torre del Greco | `67EFB605B93A1` |
+| Torre del Greco | `6B2136F3ABCD4` |
 | Pomigliano | `6926D352155D3` |
 
 [Confermato da codice]

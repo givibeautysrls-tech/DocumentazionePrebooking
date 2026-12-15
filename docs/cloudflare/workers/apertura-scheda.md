@@ -248,9 +248,9 @@ Mappatura centro -> Instance ID SendApp: [Confermato da codice]
 
 | Centro | SendApp Instance ID |
 |--------|-------------------|
-| Portici | `67F7E1DA0EF73` |
+| Portici | `6B2140F6881F0` |
 | Arzano | `67EFB424D2353` |
-| Torre del Greco | `67EFB605B93A1` |
+| Torre del Greco | `6B2136F3ABCD4` |
 | Pomigliano | `6926D352155D3` |
 
 ### CUSTOM_FIELDS — Contatto

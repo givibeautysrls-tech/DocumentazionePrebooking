@@ -10,6 +10,10 @@ Cattura lead da **Facebook Lead Ads** (webhook Meta) e da **form generici**. Per
 
 **Attivo** — ~544 linee di codice. [Confermato da codice]
 
+> **Verifica del 2026-12-15 sul codice live Cloudflare:** il codice descritto in questa pagina (Facebook Lead Ads, mappa `sendappUser`, campo Keap 165) è deployato sul worker chiamato **`leadgen`**, non su `lead-handler`. Il worker live `lead-handler` contiene la versione vecchia e semplice (Airtable + Pushover + SendApp generico) e **non usa gli Instance ID SendApp**. Per cambiare gli Instance ID va modificato il worker `leadgen`.
+>
+> Nella stessa data è stato corretto un bug nella mappa `sendappUser`: la chiave `"torre del Greco"` (G maiuscola) non veniva mai trovata perché il codice cerca `centro.toLowerCase()`; ora è `"torre del greco"`. Prima della correzione i nuovi lead di Torre del Greco venivano creati in Keap con il campo 165 vuoto.
+
 ---
 
 ## Entry Points
@@ -163,9 +167,9 @@ sequenceDiagram
 
 | Centro | Instance ID |
 |--------|-------------|
-| Portici | `67F7E1DA0EF73` |
+| Portici | `6B2140F6881F0` |
 | Arzano | `67EFB424D2353` |
-| Torre del Greco | `67EFB605B93A1` |
+| Torre del Greco | `6B2136F3ABCD4` |
 | Pomigliano | `68BFEBB41DDD0` |
 
 ---

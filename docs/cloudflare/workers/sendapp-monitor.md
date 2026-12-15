@@ -42,7 +42,7 @@ Worker di **infrastruttura per l'invio e il monitoraggio dei messaggi WhatsApp**
 {
   "number": 393331234567,
   "message": "Ciao Mario, il tuo appuntamento e confermato.",
-  "instance_id": "67F7E1DA0EF73",
+  "instance_id": "6B2140F6881F0",
   "access_token": "..."
 }
 ```

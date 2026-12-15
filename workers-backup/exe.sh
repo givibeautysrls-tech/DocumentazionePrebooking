@@ -1,7 +1,13 @@
 #!/bin/bash
+# Scarica il codice di tutti i worker Cloudflare in ./workers-backup
+# Richiede le variabili d'ambiente (mai scrivere i valori in questo file):
+#   CLOUDFLARE_ACCOUNT_ID  - ID dell'account Cloudflare
+#   CLOUDFLARE_API_TOKEN   - token API con permesso "Workers Scripts: Read"
 
-ACCOUNT_ID="e608c2806ee26a6d79157a5fcfe16427"
-API_TOKEN="cfut_5FFyOo4luXIa9P6UwNQxvVAFt0pfchPqvJvMkBwG7d43ff3f"
+: "${CLOUDFLARE_ACCOUNT_ID:?Imposta CLOUDFLARE_ACCOUNT_ID}"
+: "${CLOUDFLARE_API_TOKEN:?Imposta CLOUDFLARE_API_TOKEN}"
+ACCOUNT_ID="$CLOUDFLARE_ACCOUNT_ID"
+API_TOKEN="$CLOUDFLARE_API_TOKEN"
 
 mkdir -p workers-backup
 cd workers-backup || exit

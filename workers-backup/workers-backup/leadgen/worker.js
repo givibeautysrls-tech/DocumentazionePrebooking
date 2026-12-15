@@ -95,9 +95,9 @@ async function handleLead(raw, env, traceId) {
         const normalized = normalizeLeadWithLabels(map, labelMap);
         await forwardLeadToAirtable(normalized, env, traceId);
         const sendappUser = {
-          "portici": "67F7E1DA0EF73",
+          "portici": "6B2140F6881F0",
           "arzano": "67EFB424D2353",
-          "torre del Greco": "67EFB605B93A1",
+          "torre del greco": "6B2136F3ABCD4",
           "pomigliano": "68BFEBB41DDD0"
         };
         let centro = extractCenterFromNormalized(normalized);

@@ -39,7 +39,7 @@ sequenceDiagram
 - **Routing per centro**: Il lead-handler usa la mappa `AIRTABLE_ROUTES` per determinare base e tabella Airtable in base al centro estratto dalle risposte del form. [Confermato da codice]
 - **Centri supportati**: Arzano (`appMoFcRmbgI8rpH8`/`tblNNPcer4NqOqrpM`), Portici (`appWPbF9yD2PtQrEm`/`tbl21en6aDhgcD7T0`), Torre del Greco (`appCVqkej3tDupAQP`/`tblL6YNidW44GXBEq`). **Pomigliano ha base e table vuoti.** [Confermato da codice]
 - **Custom fields Keap** impostati alla creazione: Centro (41), Telefono pulito (171), InstanceIDSendapp (165) [Confermato da codice]
-- **SendApp Instance ID per lead-handler**: Portici=`67F7E1DA0EF73`, Arzano=`67EFB424D2353`, Torre del Greco=`67EFB605B93A1`, Pomigliano=`68BFEBB41DDD0` [Confermato da codice]
+- **SendApp Instance ID per lead-handler**: Portici=`6B2140F6881F0`, Arzano=`67EFB424D2353`, Torre del Greco=`6B2136F3ABCD4`, Pomigliano=`68BFEBB41DDD0` [Confermato da codice]
 
 ---
 

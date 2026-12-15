@@ -1,14 +1,16 @@
---3ba1c458086ae34c4fc9cf34aa510c282aace96ce6d9087d15f440e92e81
+--af1673c3a6bdad900218c883cd47308cb290094ee06eb49107cee4824d4e
 Content-Disposition: form-data; name="index.js"
 
 var __defProp = Object.defineProperty;
 var __name = (target, value) => __defProp(target, "name", { value, configurable: true });
 
-// src/index.js
+// index.js
 var __defProp2 = Object.defineProperty;
 var __name2 = /* @__PURE__ */ __name((target, value) => __defProp2(target, "name", { value, configurable: true }), "__name");
 var __defProp22 = Object.defineProperty;
 var __name22 = /* @__PURE__ */ __name2((target, value) => __defProp22(target, "name", { value, configurable: true }), "__name");
+var __defProp222 = Object.defineProperty;
+var __name222 = /* @__PURE__ */ __name22((target, value) => __defProp222(target, "name", { value, configurable: true }), "__name");
 var COLOR = {
   reset: "\x1B[0m",
   bold: "\x1B[1m",
@@ -22,6 +24,7 @@ function divider() {
   console.log("\n" + "=".repeat(80));
 }
 __name(divider, "divider");
+__name2(divider, "divider");
 function validatePrebookingRequest(data) {
   const errors = [];
   if (!data) {
@@ -62,6 +65,7 @@ function validatePrebookingRequest(data) {
 __name(validatePrebookingRequest, "validatePrebookingRequest");
 __name2(validatePrebookingRequest, "validatePrebookingRequest");
 __name22(validatePrebookingRequest, "validatePrebookingRequest");
+__name222(validatePrebookingRequest, "validatePrebookingRequest");
 function normalizePhoneNumber(telefono) {
   if (!telefono) return null;
   let cleaned = telefono.replace(/\D/g, "");
@@ -76,6 +80,7 @@ function normalizePhoneNumber(telefono) {
 __name(normalizePhoneNumber, "normalizePhoneNumber");
 __name2(normalizePhoneNumber, "normalizePhoneNumber");
 __name22(normalizePhoneNumber, "normalizePhoneNumber");
+__name222(normalizePhoneNumber, "normalizePhoneNumber");
 function validateRinvioRequest(data) {
   const errors = [];
   if (!data || typeof data !== "object") {
@@ -135,6 +140,7 @@ function validateRinvioRequest(data) {
 __name(validateRinvioRequest, "validateRinvioRequest");
 __name2(validateRinvioRequest, "validateRinvioRequest");
 __name22(validateRinvioRequest, "validateRinvioRequest");
+__name222(validateRinvioRequest, "validateRinvioRequest");
 function validateAnnullaRequest(data) {
   const errors = [];
   if (!data || typeof data !== "object") {
@@ -178,6 +184,7 @@ function validateAnnullaRequest(data) {
 __name(validateAnnullaRequest, "validateAnnullaRequest");
 __name2(validateAnnullaRequest, "validateAnnullaRequest");
 __name22(validateAnnullaRequest, "validateAnnullaRequest");
+__name222(validateAnnullaRequest, "validateAnnullaRequest");
 function validateSyncNextAppointmentRequest(data) {
   const errors = [];
   if (!data || typeof data !== "object") {
@@ -201,6 +208,7 @@ function validateSyncNextAppointmentRequest(data) {
 __name(validateSyncNextAppointmentRequest, "validateSyncNextAppointmentRequest");
 __name2(validateSyncNextAppointmentRequest, "validateSyncNextAppointmentRequest");
 __name22(validateSyncNextAppointmentRequest, "validateSyncNextAppointmentRequest");
+__name222(validateSyncNextAppointmentRequest, "validateSyncNextAppointmentRequest");
 function validateChiusuraRequest(data) {
   const errors = [];
   if (!data || typeof data !== "object") {
@@ -272,6 +280,7 @@ function validateChiusuraRequest(data) {
 __name(validateChiusuraRequest, "validateChiusuraRequest");
 __name2(validateChiusuraRequest, "validateChiusuraRequest");
 __name22(validateChiusuraRequest, "validateChiusuraRequest");
+__name222(validateChiusuraRequest, "validateChiusuraRequest");
 function formatDateTime(date = /* @__PURE__ */ new Date()) {
   const giorno = String(date.getDate()).padStart(2, "0");
   const mese = String(date.getMonth() + 1).padStart(2, "0");
@@ -284,12 +293,14 @@ function formatDateTime(date = /* @__PURE__ */ new Date()) {
 __name(formatDateTime, "formatDateTime");
 __name2(formatDateTime, "formatDateTime");
 __name22(formatDateTime, "formatDateTime");
+__name222(formatDateTime, "formatDateTime");
 function getClientIP(request) {
   return request.headers.get("CF-Connecting-IP") || request.headers.get("X-Forwarded-For")?.split(",")[0] || request.headers.get("X-Real-IP") || "IP non disponibile";
 }
 __name(getClientIP, "getClientIP");
 __name2(getClientIP, "getClientIP");
 __name22(getClientIP, "getClientIP");
+__name222(getClientIP, "getClientIP");
 function createBaseLog(request, data, result, tipo) {
   const now = /* @__PURE__ */ new Date();
   return {
@@ -324,6 +335,7 @@ function createBaseLog(request, data, result, tipo) {
 }
 __name(createBaseLog, "createBaseLog");
 __name2(createBaseLog, "createBaseLog");
+__name22(createBaseLog, "createBaseLog");
 function printBase(log) {
   divider();
   console.log(`${COLOR.bold}${COLOR.cyan} LOG OPERAZIONE: ${log.tipo.toUpperCase()} ${COLOR.reset}`);
@@ -359,6 +371,7 @@ ${COLOR.bold}ESITO:${COLOR.reset}`);
 }
 __name(printBase, "printBase");
 __name2(printBase, "printBase");
+__name22(printBase, "printBase");
 function printApertura(log) {
   const ap = log.apertura;
   if (!ap) return;
@@ -381,6 +394,7 @@ ${COLOR.bold}APPUNTAMENTO:${COLOR.reset}`);
 }
 __name(printApertura, "printApertura");
 __name2(printApertura, "printApertura");
+__name22(printApertura, "printApertura");
 function printRinvio(log) {
   const r = log.rinvio;
   if (!r) return;
@@ -410,6 +424,7 @@ ${COLOR.bold}MOTIVAZIONE:${COLOR.reset} ${r.motivazione}`);
 }
 __name(printRinvio, "printRinvio");
 __name2(printRinvio, "printRinvio");
+__name22(printRinvio, "printRinvio");
 function printAnnulla(log) {
   const a = log.annulla;
   if (!a) return;
@@ -431,6 +446,7 @@ ${COLOR.bold}MOTIVAZIONE:${COLOR.reset} ${a.motivazione}`);
 }
 __name(printAnnulla, "printAnnulla");
 __name2(printAnnulla, "printAnnulla");
+__name22(printAnnulla, "printAnnulla");
 function printChiusura(log) {
   const ch = log.chiusura;
   if (!ch) return;
@@ -468,6 +484,7 @@ ${COLOR.bold}PROSSIMO APPUNTAMENTO:${COLOR.reset}`);
 }
 __name(printChiusura, "printChiusura");
 __name2(printChiusura, "printChiusura");
+__name22(printChiusura, "printChiusura");
 function printLog(log) {
   printBase(log);
   switch (log.tipo) {
@@ -489,6 +506,7 @@ function printLog(log) {
 }
 __name(printLog, "printLog");
 __name2(printLog, "printLog");
+__name22(printLog, "printLog");
 function buildAperturaSection(data, result) {
   return {
     prebookingId: data.prebooking?.id || "N/D",
@@ -507,6 +525,7 @@ function buildAperturaSection(data, result) {
 }
 __name(buildAperturaSection, "buildAperturaSection");
 __name2(buildAperturaSection, "buildAperturaSection");
+__name22(buildAperturaSection, "buildAperturaSection");
 function formatAppointmentDateTime(isoString) {
   if (!isoString) return "N/D";
   try {
@@ -524,6 +543,7 @@ function formatAppointmentDateTime(isoString) {
 __name(formatAppointmentDateTime, "formatAppointmentDateTime");
 __name2(formatAppointmentDateTime, "formatAppointmentDateTime");
 __name22(formatAppointmentDateTime, "formatAppointmentDateTime");
+__name222(formatAppointmentDateTime, "formatAppointmentDateTime");
 async function saveLogToKV(env, log) {
   try {
     const ts = /* @__PURE__ */ new Date();
@@ -541,6 +561,7 @@ async function saveLogToKV(env, log) {
 __name(saveLogToKV, "saveLogToKV");
 __name2(saveLogToKV, "saveLogToKV");
 __name22(saveLogToKV, "saveLogToKV");
+__name222(saveLogToKV, "saveLogToKV");
 async function logAperturaScheda(request, data, result, env) {
   const log = createBaseLog(request, data, result, "apertura");
   log.apertura = buildAperturaSection(data, result);
@@ -553,6 +574,7 @@ async function logAperturaScheda(request, data, result, env) {
 __name(logAperturaScheda, "logAperturaScheda");
 __name2(logAperturaScheda, "logAperturaScheda");
 __name22(logAperturaScheda, "logAperturaScheda");
+__name222(logAperturaScheda, "logAperturaScheda");
 function buildRinvioSection(data, result) {
   return {
     motivazione: data.motivazione || null,
@@ -577,6 +599,7 @@ function buildRinvioSection(data, result) {
 }
 __name(buildRinvioSection, "buildRinvioSection");
 __name2(buildRinvioSection, "buildRinvioSection");
+__name22(buildRinvioSection, "buildRinvioSection");
 async function logRinvioAppuntamento(request, data, result, env) {
   const log = createBaseLog(request, data, result, "rinvio");
   log.rinvio = buildRinvioSection(data, result);
@@ -589,6 +612,7 @@ async function logRinvioAppuntamento(request, data, result, env) {
 __name(logRinvioAppuntamento, "logRinvioAppuntamento");
 __name2(logRinvioAppuntamento, "logRinvioAppuntamento");
 __name22(logRinvioAppuntamento, "logRinvioAppuntamento");
+__name222(logRinvioAppuntamento, "logRinvioAppuntamento");
 function buildAnnullaSection(data, result) {
   return {
     motivazione: data.motivazione || null,
@@ -605,6 +629,7 @@ function buildAnnullaSection(data, result) {
 }
 __name(buildAnnullaSection, "buildAnnullaSection");
 __name2(buildAnnullaSection, "buildAnnullaSection");
+__name22(buildAnnullaSection, "buildAnnullaSection");
 async function logAnnullaAppuntamento(request, data, result, env) {
   const log = createBaseLog(request, data, result, "annulla");
   log.annulla = buildAnnullaSection(data, result);
@@ -617,6 +642,7 @@ async function logAnnullaAppuntamento(request, data, result, env) {
 __name(logAnnullaAppuntamento, "logAnnullaAppuntamento");
 __name2(logAnnullaAppuntamento, "logAnnullaAppuntamento");
 __name22(logAnnullaAppuntamento, "logAnnullaAppuntamento");
+__name222(logAnnullaAppuntamento, "logAnnullaAppuntamento");
 function buildChiusuraSection(data, result) {
   return {
     appuntamentoConcluso: data.appuntamento ? {
@@ -646,6 +672,7 @@ function buildChiusuraSection(data, result) {
 }
 __name(buildChiusuraSection, "buildChiusuraSection");
 __name2(buildChiusuraSection, "buildChiusuraSection");
+__name22(buildChiusuraSection, "buildChiusuraSection");
 async function logChiusura(request, data, result, env) {
   const log = createBaseLog(request, data, result, "chiusura");
   log.chiusura = buildChiusuraSection(data, result);
@@ -658,6 +685,7 @@ async function logChiusura(request, data, result, env) {
 __name(logChiusura, "logChiusura");
 __name2(logChiusura, "logChiusura");
 __name22(logChiusura, "logChiusura");
+__name222(logChiusura, "logChiusura");
 async function logSyncNextAppointment(request, data, result, env) {
   const log = createBaseLog(request, data, result, "sync-next-appointment");
   log.syncNextAppointment = {
@@ -674,6 +702,7 @@ async function logSyncNextAppointment(request, data, result, env) {
 __name(logSyncNextAppointment, "logSyncNextAppointment");
 __name2(logSyncNextAppointment, "logSyncNextAppointment");
 __name22(logSyncNextAppointment, "logSyncNextAppointment");
+__name222(logSyncNextAppointment, "logSyncNextAppointment");
 async function sendPushoverNotification(env, notification) {
   if (!env.PUSHOVER_TOKEN || !env.PUSHOVER_USER) {
     console.warn("\u26A0\uFE0F Pushover non configurato (PUSHOVER_TOKEN o PUSHOVER_USER mancanti)");
@@ -734,6 +763,7 @@ async function sendPushoverNotification(env, notification) {
 __name(sendPushoverNotification, "sendPushoverNotification");
 __name2(sendPushoverNotification, "sendPushoverNotification");
 __name22(sendPushoverNotification, "sendPushoverNotification");
+__name222(sendPushoverNotification, "sendPushoverNotification");
 function formatRinvioNotification(data) {
   const { centro, cliente, appuntamento, rinvio, motivazione } = data;
   const nomeCliente = typeof cliente === "string" ? cliente : cliente.nome || "Cliente";
@@ -760,6 +790,7 @@ function formatRinvioNotification(data) {
 __name(formatRinvioNotification, "formatRinvioNotification");
 __name2(formatRinvioNotification, "formatRinvioNotification");
 __name22(formatRinvioNotification, "formatRinvioNotification");
+__name222(formatRinvioNotification, "formatRinvioNotification");
 function formatDateItalian(isoString) {
   if (!isoString) return "N/D";
   const date = new Date(isoString);
@@ -771,6 +802,7 @@ function formatDateItalian(isoString) {
 __name(formatDateItalian, "formatDateItalian");
 __name2(formatDateItalian, "formatDateItalian");
 __name22(formatDateItalian, "formatDateItalian");
+__name222(formatDateItalian, "formatDateItalian");
 function formatCurrency(value) {
   if (!value) return "0,00 \u20AC";
   return value.toFixed(2).replace(".", ",") + " \u20AC";
@@ -778,6 +810,7 @@ function formatCurrency(value) {
 __name(formatCurrency, "formatCurrency");
 __name2(formatCurrency, "formatCurrency");
 __name22(formatCurrency, "formatCurrency");
+__name222(formatCurrency, "formatCurrency");
 function formatChiusuraNotification(data) {
   const { centro, cliente, acquisto } = data;
   const nomeCliente = typeof cliente === "string" ? cliente : cliente.nome || "Cliente";
@@ -823,6 +856,7 @@ function formatChiusuraNotification(data) {
 __name(formatChiusuraNotification, "formatChiusuraNotification");
 __name2(formatChiusuraNotification, "formatChiusuraNotification");
 __name22(formatChiusuraNotification, "formatChiusuraNotification");
+__name222(formatChiusuraNotification, "formatChiusuraNotification");
 function formatAnnullaNotification(data) {
   const { centro, cliente, appuntamento, motivazione } = data;
   const nomeCliente = typeof cliente === "string" ? cliente : cliente.nome || "Cliente";
@@ -848,6 +882,7 @@ function formatAnnullaNotification(data) {
 __name(formatAnnullaNotification, "formatAnnullaNotification");
 __name2(formatAnnullaNotification, "formatAnnullaNotification");
 __name22(formatAnnullaNotification, "formatAnnullaNotification");
+__name222(formatAnnullaNotification, "formatAnnullaNotification");
 var CONFIG = {
   // Endpoint Keap
   KEAP: {
@@ -859,9 +894,9 @@ var CONFIG = {
   },
   // Mappatura Centri -> SendApp Instance ID
   CENTRO_TO_SENDAPP: {
-    "Portici": "67F7E1DA0EF73",
+    "Portici": "6B2140F6881F0",
     "Arzano": "67EFB424D2353",
-    "Torre del Greco": "67EFB605B93A1",
+    "Torre del Greco": "6B2136F3ABCD4",
     "Pomigliano": "6926D352155D3"
   },
   // Tag IDs per appuntamenti
@@ -1051,6 +1086,7 @@ async function getValidKeapToken(env) {
 __name(getValidKeapToken, "getValidKeapToken");
 __name2(getValidKeapToken, "getValidKeapToken");
 __name22(getValidKeapToken, "getValidKeapToken");
+__name222(getValidKeapToken, "getValidKeapToken");
 async function refreshKeapToken(env, refreshToken) {
   const credentials = `${env.KEAP_CLIENT_ID}:${env.KEAP_CLIENT_SECRET}`;
   const basicAuth = "Basic " + btoa(credentials);
@@ -1084,6 +1120,7 @@ async function refreshKeapToken(env, refreshToken) {
 __name(refreshKeapToken, "refreshKeapToken");
 __name2(refreshKeapToken, "refreshKeapToken");
 __name22(refreshKeapToken, "refreshKeapToken");
+__name222(refreshKeapToken, "refreshKeapToken");
 async function updateAirtableTokens(env, accessToken, refreshToken, timestamp) {
   try {
     const url = `https://api.airtable.com/v0/${env.AUTH_BASE_ID}/KeapAuth/${env.AUTH_RECORD_ID}`;
@@ -1108,6 +1145,7 @@ async function updateAirtableTokens(env, accessToken, refreshToken, timestamp) {
 __name(updateAirtableTokens, "updateAirtableTokens");
 __name2(updateAirtableTokens, "updateAirtableTokens");
 __name22(updateAirtableTokens, "updateAirtableTokens");
+__name222(updateAirtableTokens, "updateAirtableTokens");
 async function cercaContattoKeap(env, cliente, centro) {
   const token = await getValidKeapToken(env);
   const searchParams = new URLSearchParams();
@@ -1157,6 +1195,7 @@ async function cercaContattoKeap(env, cliente, centro) {
 __name(cercaContattoKeap, "cercaContattoKeap");
 __name2(cercaContattoKeap, "cercaContattoKeap");
 __name22(cercaContattoKeap, "cercaContattoKeap");
+__name222(cercaContattoKeap, "cercaContattoKeap");
 async function checkContactNeedsUpdate(contatto, cliente, centro) {
   const payload = {
     phone_numbers: [],
@@ -1215,6 +1254,7 @@ async function checkContactNeedsUpdate(contatto, cliente, centro) {
 __name(checkContactNeedsUpdate, "checkContactNeedsUpdate");
 __name2(checkContactNeedsUpdate, "checkContactNeedsUpdate");
 __name22(checkContactNeedsUpdate, "checkContactNeedsUpdate");
+__name222(checkContactNeedsUpdate, "checkContactNeedsUpdate");
 async function updateContact(env, contactId, payload) {
   const token = await getValidKeapToken(env);
   const response = await fetch(`${CONFIG.KEAP.CONTACTS}/${contactId}`, {
@@ -1234,6 +1274,7 @@ async function updateContact(env, contactId, payload) {
 __name(updateContact, "updateContact");
 __name2(updateContact, "updateContact");
 __name22(updateContact, "updateContact");
+__name222(updateContact, "updateContact");
 async function creaContattoKeap(env, cliente, centro) {
   const token = await getValidKeapToken(env);
   if (!cliente.email && !cliente.telefono) {
@@ -1288,6 +1329,7 @@ async function creaContattoKeap(env, cliente, centro) {
 __name(creaContattoKeap, "creaContattoKeap");
 __name2(creaContattoKeap, "creaContattoKeap");
 __name22(creaContattoKeap, "creaContattoKeap");
+__name222(creaContattoKeap, "creaContattoKeap");
 function convertiInRomaSeUTC(dataISO) {
   const isUTC = /Z$|[+-]00:00$/.test(dataISO);
   if (!isUTC) {
@@ -1297,7 +1339,7 @@ function convertiInRomaSeUTC(dataISO) {
   const mese = dataUTC.getUTCMonth();
   const giorno = dataUTC.getUTCDate();
   const anno = dataUTC.getUTCFullYear();
-  const ultimaDomenica = /* @__PURE__ */ __name22((m) => {
+  const ultimaDomenica = /* @__PURE__ */ __name222((m) => {
     const ultimoGiorno = new Date(Date.UTC(anno, m + 1, 0));
     const day = ultimoGiorno.getUTCDay();
     return ultimoGiorno.getUTCDate() - day;
@@ -1310,6 +1352,7 @@ function convertiInRomaSeUTC(dataISO) {
 __name(convertiInRomaSeUTC, "convertiInRomaSeUTC");
 __name2(convertiInRomaSeUTC, "convertiInRomaSeUTC");
 __name22(convertiInRomaSeUTC, "convertiInRomaSeUTC");
+__name222(convertiInRomaSeUTC, "convertiInRomaSeUTC");
 function formatKeapDate(dateStr) {
   const [yyyy, mm, dd] = dateStr.split("-");
   return `${yyyy}${mm}${dd}`;
@@ -1317,6 +1360,7 @@ function formatKeapDate(dateStr) {
 __name(formatKeapDate, "formatKeapDate");
 __name2(formatKeapDate, "formatKeapDate");
 __name22(formatKeapDate, "formatKeapDate");
+__name222(formatKeapDate, "formatKeapDate");
 function estraiDataEOra(isoString) {
   const match = isoString.match(/^(\d{4}-\d{2}-\d{2})T(\d{2}):(\d{2})/);
   if (!match) {
@@ -1329,6 +1373,7 @@ function estraiDataEOra(isoString) {
 __name(estraiDataEOra, "estraiDataEOra");
 __name2(estraiDataEOra, "estraiDataEOra");
 __name22(estraiDataEOra, "estraiDataEOra");
+__name222(estraiDataEOra, "estraiDataEOra");
 function toGiornoMeseAnno(dateInput) {
   const date = new Date(dateInput);
   const giorno = String(date.getDate()).padStart(2, "0");
@@ -1339,6 +1384,7 @@ function toGiornoMeseAnno(dateInput) {
 __name(toGiornoMeseAnno, "toGiornoMeseAnno");
 __name2(toGiornoMeseAnno, "toGiornoMeseAnno");
 __name22(toGiornoMeseAnno, "toGiornoMeseAnno");
+__name222(toGiornoMeseAnno, "toGiornoMeseAnno");
 function getTodayFormatted() {
   const today = /* @__PURE__ */ new Date();
   const day = String(today.getDate()).padStart(2, "0");
@@ -1349,12 +1395,14 @@ function getTodayFormatted() {
 __name(getTodayFormatted, "getTodayFormatted");
 __name2(getTodayFormatted, "getTodayFormatted");
 __name22(getTodayFormatted, "getTodayFormatted");
+__name222(getTodayFormatted, "getTodayFormatted");
 function calculateEndTime(startISO) {
   return new Date(new Date(startISO).getTime() + 30 * 60 * 1e3).toISOString();
 }
 __name(calculateEndTime, "calculateEndTime");
 __name2(calculateEndTime, "calculateEndTime");
 __name22(calculateEndTime, "calculateEndTime");
+__name222(calculateEndTime, "calculateEndTime");
 function isPostponedAtLeastDays(oldISO, newISO, minDays = 4) {
   const oldD = new Date(oldISO);
   const newD = new Date(newISO);
@@ -1370,6 +1418,7 @@ function isPostponedAtLeastDays(oldISO, newISO, minDays = 4) {
 __name(isPostponedAtLeastDays, "isPostponedAtLeastDays");
 __name2(isPostponedAtLeastDays, "isPostponedAtLeastDays");
 __name22(isPostponedAtLeastDays, "isPostponedAtLeastDays");
+__name222(isPostponedAtLeastDays, "isPostponedAtLeastDays");
 async function creaAppuntamentoKeap(env, contactId, startISO, trattamenti) {
   const token = await getValidKeapToken(env);
   const endISO = calculateEndTime(startISO);
@@ -1400,6 +1449,7 @@ Fissato il: ${getTodayFormatted()}`,
 __name(creaAppuntamentoKeap, "creaAppuntamentoKeap");
 __name2(creaAppuntamentoKeap, "creaAppuntamentoKeap");
 __name22(creaAppuntamentoKeap, "creaAppuntamentoKeap");
+__name222(creaAppuntamentoKeap, "creaAppuntamentoKeap");
 async function aggiornaCustomFieldsAppuntamento(env, appointmentId, customFields) {
   const token = await getValidKeapToken(env);
   const xmlBody = `<?xml version="1.0"?>
@@ -1436,6 +1486,7 @@ async function aggiornaCustomFieldsAppuntamento(env, appointmentId, customFields
 __name(aggiornaCustomFieldsAppuntamento, "aggiornaCustomFieldsAppuntamento");
 __name2(aggiornaCustomFieldsAppuntamento, "aggiornaCustomFieldsAppuntamento");
 __name22(aggiornaCustomFieldsAppuntamento, "aggiornaCustomFieldsAppuntamento");
+__name222(aggiornaCustomFieldsAppuntamento, "aggiornaCustomFieldsAppuntamento");
 async function fillAppointmentFields(env, contactId, numeroAppuntamento, appoData) {
   const token = await getValidKeapToken(env);
   const fields = CONFIG.APPOINTMENT_FIELDS[numeroAppuntamento];
@@ -1467,6 +1518,7 @@ async function fillAppointmentFields(env, contactId, numeroAppuntamento, appoDat
 __name(fillAppointmentFields, "fillAppointmentFields");
 __name2(fillAppointmentFields, "fillAppointmentFields");
 __name22(fillAppointmentFields, "fillAppointmentFields");
+__name222(fillAppointmentFields, "fillAppointmentFields");
 async function resetAppointmentSlot(env, contactId, numeroAppuntamento, dataRinvio, incasso, noMsg = false) {
   const token = await getValidKeapToken(env);
   const fields = CONFIG.APPOINTMENT_FIELDS[numeroAppuntamento];
@@ -1501,6 +1553,7 @@ async function resetAppointmentSlot(env, contactId, numeroAppuntamento, dataRinv
 __name(resetAppointmentSlot, "resetAppointmentSlot");
 __name2(resetAppointmentSlot, "resetAppointmentSlot");
 __name22(resetAppointmentSlot, "resetAppointmentSlot");
+__name222(resetAppointmentSlot, "resetAppointmentSlot");
 async function applyResetTags(env, contactId, tagIds) {
   const token = await getValidKeapToken(env);
   const payload = {
@@ -1523,6 +1576,7 @@ async function applyResetTags(env, contactId, tagIds) {
 __name(applyResetTags, "applyResetTags");
 __name2(applyResetTags, "applyResetTags");
 __name22(applyResetTags, "applyResetTags");
+__name222(applyResetTags, "applyResetTags");
 async function cancelAppointmentSlot(env, contactId, numeroAppuntamento, incasso) {
   const token = await getValidKeapToken(env);
   const fields = CONFIG.APPOINTMENT_FIELDS[numeroAppuntamento];
@@ -1550,6 +1604,7 @@ async function cancelAppointmentSlot(env, contactId, numeroAppuntamento, incasso
 __name(cancelAppointmentSlot, "cancelAppointmentSlot");
 __name2(cancelAppointmentSlot, "cancelAppointmentSlot");
 __name22(cancelAppointmentSlot, "cancelAppointmentSlot");
+__name222(cancelAppointmentSlot, "cancelAppointmentSlot");
 async function getContactTags(env, contactId) {
   const token = await getValidKeapToken(env);
   const response = await fetch(`${CONFIG.KEAP.CONTACTS}/${contactId}/tags`, {
@@ -1568,6 +1623,7 @@ async function getContactTags(env, contactId) {
 __name(getContactTags, "getContactTags");
 __name2(getContactTags, "getContactTags");
 __name22(getContactTags, "getContactTags");
+__name222(getContactTags, "getContactTags");
 async function setContactTags(env, contactId, tagIds) {
   const token = await getValidKeapToken(env);
   const payload = {
@@ -1590,6 +1646,7 @@ async function setContactTags(env, contactId, tagIds) {
 __name(setContactTags, "setContactTags");
 __name2(setContactTags, "setContactTags");
 __name22(setContactTags, "setContactTags");
+__name222(setContactTags, "setContactTags");
 async function removeContactTags(env, contactId, tagIds) {
   const token = await getValidKeapToken(env);
   for (const tagId of tagIds) {
@@ -1624,6 +1681,7 @@ async function removeContactTags(env, contactId, tagIds) {
 __name(removeContactTags, "removeContactTags");
 __name2(removeContactTags, "removeContactTags");
 __name22(removeContactTags, "removeContactTags");
+__name222(removeContactTags, "removeContactTags");
 async function determineAppointmentNumber(env, contactId, trattamenti) {
   const tags = await getContactTags(env, contactId);
   let numeroAppuntamento;
@@ -1680,6 +1738,7 @@ async function determineAppointmentNumber(env, contactId, trattamenti) {
 __name(determineAppointmentNumber, "determineAppointmentNumber");
 __name2(determineAppointmentNumber, "determineAppointmentNumber");
 __name22(determineAppointmentNumber, "determineAppointmentNumber");
+__name222(determineAppointmentNumber, "determineAppointmentNumber");
 async function handleAppointmentTags(env, contactId, trattamenti) {
   const result = await determineAppointmentNumber(env, contactId, trattamenti);
   if (result.tags.length > 0) {
@@ -1690,6 +1749,7 @@ async function handleAppointmentTags(env, contactId, trattamenti) {
 __name(handleAppointmentTags, "handleAppointmentTags");
 __name2(handleAppointmentTags, "handleAppointmentTags");
 __name22(handleAppointmentTags, "handleAppointmentTags");
+__name222(handleAppointmentTags, "handleAppointmentTags");
 async function syncNextAppointment(env, contactId) {
   try {
     console.log("\u{1F4C5} syncNextAppointment: Fetching contact with appointment fields...");
@@ -1789,6 +1849,7 @@ async function syncNextAppointment(env, contactId) {
 __name(syncNextAppointment, "syncNextAppointment");
 __name2(syncNextAppointment, "syncNextAppointment");
 __name22(syncNextAppointment, "syncNextAppointment");
+__name222(syncNextAppointment, "syncNextAppointment");
 async function updateNextAppointmentFields(env, contactId, appointmentData) {
   try {
     const token = await getValidKeapToken(env);
@@ -1843,6 +1904,7 @@ async function updateNextAppointmentFields(env, contactId, appointmentData) {
 __name(updateNextAppointmentFields, "updateNextAppointmentFields");
 __name2(updateNextAppointmentFields, "updateNextAppointmentFields");
 __name22(updateNextAppointmentFields, "updateNextAppointmentFields");
+__name222(updateNextAppointmentFields, "updateNextAppointmentFields");
 var index_default = {
   async fetch(request, env, ctx) {
     const corsHeaders = {
@@ -2130,6 +2192,7 @@ async function handleChiusuraScheda(request, env) {
 __name(handleChiusuraScheda, "handleChiusuraScheda");
 __name2(handleChiusuraScheda, "handleChiusuraScheda");
 __name22(handleChiusuraScheda, "handleChiusuraScheda");
+__name222(handleChiusuraScheda, "handleChiusuraScheda");
 async function registraOrdineKeap(env, contactId, acquisto) {
   const token = await getValidKeapToken(env);
   const items = [];
@@ -2189,6 +2252,7 @@ async function registraOrdineKeap(env, contactId, acquisto) {
 __name(registraOrdineKeap, "registraOrdineKeap");
 __name2(registraOrdineKeap, "registraOrdineKeap");
 __name22(registraOrdineKeap, "registraOrdineKeap");
+__name222(registraOrdineKeap, "registraOrdineKeap");
 async function applicaTagRecensione(env, contactId) {
   const token = await getValidKeapToken(env);
   const payload = {
@@ -2212,6 +2276,7 @@ async function applicaTagRecensione(env, contactId) {
 __name(applicaTagRecensione, "applicaTagRecensione");
 __name2(applicaTagRecensione, "applicaTagRecensione");
 __name22(applicaTagRecensione, "applicaTagRecensione");
+__name222(applicaTagRecensione, "applicaTagRecensione");
 async function handleAnnullaAppuntamento(request, env) {
   console.log("\u274C handleAnnullaAppuntamento: START");
   let data;
@@ -2325,6 +2390,7 @@ async function handleAnnullaAppuntamento(request, env) {
 __name(handleAnnullaAppuntamento, "handleAnnullaAppuntamento");
 __name2(handleAnnullaAppuntamento, "handleAnnullaAppuntamento");
 __name22(handleAnnullaAppuntamento, "handleAnnullaAppuntamento");
+__name222(handleAnnullaAppuntamento, "handleAnnullaAppuntamento");
 async function handleRinvioAppuntamento(request, env) {
   console.log("\u{1F4C5} handleRinvioAppuntamento: START");
   let data;
@@ -2482,6 +2548,7 @@ async function handleRinvioAppuntamento(request, env) {
 __name(handleRinvioAppuntamento, "handleRinvioAppuntamento");
 __name2(handleRinvioAppuntamento, "handleRinvioAppuntamento");
 __name22(handleRinvioAppuntamento, "handleRinvioAppuntamento");
+__name222(handleRinvioAppuntamento, "handleRinvioAppuntamento");
 async function handleSyncNextAppointment(request, env) {
   console.log("\u{1F680} handleSyncNextAppointment: START");
   let data;
@@ -2548,6 +2615,7 @@ async function handleSyncNextAppointment(request, env) {
 __name(handleSyncNextAppointment, "handleSyncNextAppointment");
 __name2(handleSyncNextAppointment, "handleSyncNextAppointment");
 __name22(handleSyncNextAppointment, "handleSyncNextAppointment");
+__name222(handleSyncNextAppointment, "handleSyncNextAppointment");
 async function handleAperturaScheda(request, env) {
   console.log("\u{1F680} handleAperturaScheda: START");
   let data;
@@ -2700,6 +2768,7 @@ async function handleAperturaScheda(request, env) {
 __name(handleAperturaScheda, "handleAperturaScheda");
 __name2(handleAperturaScheda, "handleAperturaScheda");
 __name22(handleAperturaScheda, "handleAperturaScheda");
+__name222(handleAperturaScheda, "handleAperturaScheda");
 function jsonResponse(data, status = 200, additionalHeaders = {}) {
   return new Response(JSON.stringify(data, null, 2), {
     status,
@@ -2712,6 +2781,7 @@ function jsonResponse(data, status = 200, additionalHeaders = {}) {
 __name(jsonResponse, "jsonResponse");
 __name2(jsonResponse, "jsonResponse");
 __name22(jsonResponse, "jsonResponse");
+__name222(jsonResponse, "jsonResponse");
 async function getRecentLogs(env, searchParams) {
   if (!env.LOGS_KV) {
     return {
@@ -2767,6 +2837,7 @@ async function getRecentLogs(env, searchParams) {
 __name(getRecentLogs, "getRecentLogs");
 __name2(getRecentLogs, "getRecentLogs");
 __name22(getRecentLogs, "getRecentLogs");
+__name222(getRecentLogs, "getRecentLogs");
 function filterLogs(logs, params) {
   return logs.filter((entry) => {
     const log = entry.data;
@@ -2801,6 +2872,7 @@ function filterLogs(logs, params) {
 __name(filterLogs, "filterLogs");
 __name2(filterLogs, "filterLogs");
 __name22(filterLogs, "filterLogs");
+__name222(filterLogs, "filterLogs");
 async function getLogByKey(env, key) {
   if (!env.LOGS_KV) {
     return null;
@@ -2816,9 +2888,10 @@ async function getLogByKey(env, key) {
 __name(getLogByKey, "getLogByKey");
 __name2(getLogByKey, "getLogByKey");
 __name22(getLogByKey, "getLogByKey");
+__name222(getLogByKey, "getLogByKey");
 export {
   index_default as default
 };
 //# sourceMappingURL=index.js.map
 
---3ba1c458086ae34c4fc9cf34aa510c282aace96ce6d9087d15f440e92e81--
+--af1673c3a6bdad900218c883cd47308cb290094ee06eb49107cee4824d4e--

@@ -16,6 +16,8 @@ Il worker `leadgen` (backup: `workers-backup/leadgen/`) contiene il codice compl
 
 **Azione consigliata:** Verificare quale codice e' effettivamente in produzione e allineare i nomi. Dismettere il worker non utilizzato.
 
+**Verifica 2026-12-15:** sul codice live Cloudflare il worker `leadgen` contiene il codice completo (Facebook Lead Ads + Instance ID SendApp), mentre `lead-handler` contiene la versione vecchia senza Instance ID. I nomi nel backup corrispondono quindi ai worker live; e' la documentazione di `lead-handler.md` a descrivere in realta' `leadgen`.
+
 ### 1.2 `prebooking` (parzialmente sostituito da `apertura-scheda`)
 
 Il worker `prebooking` espone route `/setAppointment`, `/cancelAppointment/{id}`, `/resetAppointment/{id}` e `/setOpportunity`. Di queste, `/setAppointment` e `/setOpportunity` contengono handler vuoti (commento nel codice, nessuna logica implementata). Solo `/cancelAppointment` e `/resetAppointment` hanno implementazione funzionante (notifiche Pushover). [Confermato da codice]
@@ -147,7 +149,7 @@ Tutti gli identificatori critici sono hardcoded direttamente nel codice sorgente
 | Custom Field IDs | 41, 133, 135, 137, 139, 141, 143, 145, 147, 151, 153, 157, 159, 163, 165, 167, 171, 173, 177, 179, 181, 185, 187, 189, 191, 193, 195, 197, 199, 201, 203, 207, 209, 213, 215, 217, 219, 221, 225, 227, 229, 231, 233, 235, 237, 239 | `apertura-scheda`, `leadgen` |
 | Airtable Base IDs | `appMoFcRmbgI8rpH8`, `appWPbF9yD2PtQrEm`, `appCVqkej3tDupAQP` | `leadgen` |
 | Airtable Table IDs | `tblNNPcer4NqOqrpM`, `tbl21en6aDhgcD7T0`, `tblL6YNidW44GXBEq` | `leadgen` |
-| SendApp Instance IDs | `67F7E1DA0EF73`, `67EFB424D2353`, `67EFB605B93A1`, `6926D352155D3`, `68BFEBB41DDD0` | `apertura-scheda`, `leadgen` |
+| SendApp Instance IDs | `6B2140F6881F0`, `67EFB424D2353`, `6B2136F3ABCD4`, `6926D352155D3`, `68BFEBB41DDD0` | `apertura-scheda`, `leadgen` |
 
 [Confermato da codice]
 

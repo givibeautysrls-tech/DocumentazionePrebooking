@@ -50,7 +50,7 @@ Worker per il **recupero delle informazioni complete di un contatto Keap**, incl
   "phone_numbers": [...],
   "custom_fields": [
     { "id": 41, "content": "Portici" },
-    { "id": 165, "content": "67F7E1DA0EF73" }
+    { "id": 165, "content": "6B2140F6881F0" }
   ]
 }
 ```
