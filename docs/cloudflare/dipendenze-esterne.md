@@ -83,7 +83,7 @@ graph TD
 | **Usato da** | `apertura-scheda`, `sendapp-monitor`, `lead-handler`, `leadgen` (legacy) |
 | **Operazioni** | Invio messaggi WhatsApp, verifica stato istanza, riconnessione |
 | **Istanze per centro** | Portici: `6B2140F6881F0`, Arzano: `67EFB424D2353`, Torre del Greco: `6B2136F3ABCD4`, Pomigliano: varia per worker |
-| **Criticita** | L'ID istanza Pomigliano differisce tra `apertura-scheda` (`6926D352155D3`) e `lead-handler` (`68BFEBB41DDD0`) [Confermato da codice] |
+| **Criticita** | **[RISOLTO il 2026-12-16]** Pomigliano = `6926D352155D3` in tutti i worker. Storico: l'ID istanza Pomigliano differiva tra `apertura-scheda` (`6926D352155D3`) e `lead-handler` (`68BFEBB41DDD0`) [Confermato da codice] |
 | **Gestione errori** | Reconnect automatico su "Instance ID Invalidated" [Confermato da codice] |
 
 [Confermato da codice]

@@ -289,7 +289,7 @@ Custom fields per appuntamento (per numero appuntamento): [Confermato da codice]
 
 | # | Tipo | Descrizione | Gravita |
 |---|------|-------------|---------|
-| 1 | **Discrepanza SendApp** | L'Instance ID di Pomigliano (`6926D352155D3`) differisce da quello in `lead-handler` (`68BFEBB41DDD0`). Potrebbe causare invio a istanza sbagliata. | Alta [Confermato da codice] |
+| 1 | **Discrepanza SendApp** | **[RISOLTO il 2026-12-16]** `leadgen` allineato a `6926D352155D3`. Storico: l'Instance ID di Pomigliano (`6926D352155D3`) differisce da quello in `lead-handler` (`68BFEBB41DDD0`). Potrebbe causare invio a istanza sbagliata. | Alta [Confermato da codice] |
 | 2 | **Dimensione codice** | ~2759 linee in un singolo worker — difficile da manutenere e testare | Media [Confermato da codice] |
 | 3 | **Route deprecate** | `/api/apertura-scheda` e `/api/prebooking` sono ancora presenti — da rimuovere dopo verifica che nessun client le usi | Bassa [Confermato da codice] |
 | 4 | **Dipendenza multipla** | Il worker dipende da 5 servizi esterni — un guasto su uno qualsiasi puo bloccare l'operazione | Media [Inferito da contesto] |

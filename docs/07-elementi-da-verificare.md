@@ -49,7 +49,7 @@ Questo documento cataloga tutti gli elementi del sistema che sono stati inferiti
 
 **Da verificare:**
 - [ ] Quale ID e' attualmente attivo sulla piattaforma SendApp per il centro Pomigliano?
-- [ ] L'ID `68BFEBB41DDD0` e' stato sostituito da `6926D352155D3` o viceversa?
+- [x] L'ID `68BFEBB41DDD0` e' stato sostituito da `6926D352155D3` o viceversa? → Confermato `6926D352155D3` (2026-12-16), `leadgen` corretto.
 - [ ] I contatti Keap di Pomigliano hanno valori misti nel custom field 165?
 
 **Priorita':** Alta — impatto sulle comunicazioni WhatsApp.

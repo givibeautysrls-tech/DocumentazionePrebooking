@@ -98,7 +98,7 @@ async function handleLead(raw, env, traceId) {
           "portici": "6B2140F6881F0",
           "arzano": "67EFB424D2353",
           "torre del greco": "6B2136F3ABCD4",
-          "pomigliano": "68BFEBB41DDD0"
+          "pomigliano": "6926D352155D3"
         };
         let centro = extractCenterFromNormalized(normalized);
         const custom_fields = [

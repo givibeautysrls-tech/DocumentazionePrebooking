@@ -170,7 +170,7 @@ sequenceDiagram
 | Portici | `6B2140F6881F0` |
 | Arzano | `67EFB424D2353` |
 | Torre del Greco | `6B2136F3ABCD4` |
-| Pomigliano | `68BFEBB41DDD0` |
+| Pomigliano | `6926D352155D3` |
 
 ---
 
@@ -179,7 +179,7 @@ sequenceDiagram
 | # | Tipo | Descrizione | Gravita |
 |---|------|-------------|---------|
 | 1 | **Pomigliano Airtable mancante** | Base e tabella Airtable per Pomigliano sono stringhe vuote — i lead di questo centro NON vengono salvati su Airtable | Alta [Confermato da codice] |
-| 2 | **Discrepanza SendApp Pomigliano** | L'Instance ID di Pomigliano qui e `68BFEBB41DDD0`, diverso da `6926D352155D3` usato in `apertura-scheda` | Alta [Confermato da codice] |
+| 2 | **Discrepanza SendApp Pomigliano** | **[RISOLTO il 2026-12-16]** ora `6926D352155D3`. Storico: l'Instance ID di Pomigliano qui e `68BFEBB41DDD0`, diverso da `6926D352155D3` usato in `apertura-scheda` | Alta [Confermato da codice] |
 | 3 | **Sicurezza webhook** | La verifica HMAC SHA-256 e implementata correttamente per il webhook Meta | Positivo [Confermato da codice] |
 | 4 | **Form senza auth** | L'endpoint `/form` non ha verifica di firma — chiunque puo inviare lead falsi | Media [Inferito da contesto] |
 | 5 | **Token Facebook** | I page token hanno scadenza e richiedono rinnovo manuale periodico | Media [Inferito da contesto] |

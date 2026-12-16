@@ -122,7 +122,7 @@ Come **workaround**, il sistema implementa 5 "slot" numerati (A1-A5), ognuno con
 
 [Confermato da codice]
 
-> **Attenzione:** Nel `lead-handler`, Pomigliano ha un Instance ID diverso: `68BFEBB41DDD0`. Vedere [06-rischi-debito-tecnico.md](./06-rischi-debito-tecnico.md). [Confermato da codice]
+> **[RISOLTO il 2026-12-16]** In passato `leadgen` usava per Pomigliano un Instance ID diverso (`68BFEBB41DDD0`); dal 2026-12-16 tutti i worker usano `6926D352155D3`. Vedere [06-rischi-debito-tecnico.md](./06-rischi-debito-tecnico.md). [Confermato da codice]
 
 ---
 

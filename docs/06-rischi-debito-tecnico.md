@@ -73,6 +73,8 @@ var AIRTABLE_ROUTES = {
 
 ## 4. SendApp Instance ID inconsistenza
 
+> **[RISOLTO il 2026-12-16]** L'utente ha confermato in SendApp che l'ID corretto di Pomigliano e' `6926D352155D3`. Il worker `leadgen` e' stato corretto e ora tutti i worker usano lo stesso ID. In Keap nessun contatto aveva l'ID errato. La sezione resta come storico.
+
 Due worker utilizzano mappe diverse per il SendApp Instance ID di Pomigliano:
 
 | Worker | Contesto | Pomigliano Instance ID |
@@ -149,7 +151,7 @@ Tutti gli identificatori critici sono hardcoded direttamente nel codice sorgente
 | Custom Field IDs | 41, 133, 135, 137, 139, 141, 143, 145, 147, 151, 153, 157, 159, 163, 165, 167, 171, 173, 177, 179, 181, 185, 187, 189, 191, 193, 195, 197, 199, 201, 203, 207, 209, 213, 215, 217, 219, 221, 225, 227, 229, 231, 233, 235, 237, 239 | `apertura-scheda`, `leadgen` |
 | Airtable Base IDs | `appMoFcRmbgI8rpH8`, `appWPbF9yD2PtQrEm`, `appCVqkej3tDupAQP` | `leadgen` |
 | Airtable Table IDs | `tblNNPcer4NqOqrpM`, `tbl21en6aDhgcD7T0`, `tblL6YNidW44GXBEq` | `leadgen` |
-| SendApp Instance IDs | `6B2140F6881F0`, `67EFB424D2353`, `6B2136F3ABCD4`, `6926D352155D3`, `68BFEBB41DDD0` | `apertura-scheda`, `leadgen` |
+| SendApp Instance IDs | `6B2140F6881F0`, `67EFB424D2353`, `6B2136F3ABCD4`, `6926D352155D3` (`68BFEBB41DDD0` obsoleto, rimosso il 2026-12-16) | `apertura-scheda`, `leadgen` |
 
 [Confermato da codice]
 
