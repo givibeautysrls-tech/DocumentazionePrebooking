@@ -214,6 +214,8 @@ Allo stesso modo, `APPOINTMENT_TAGS` definisce tag per A1-A10. I validatori (`va
 
 **Impatto residuo:** Se un cliente ha 10 appuntamenti attivi e ne viene creato un undicesimo, il worker restituira' errore "ha gia' 10 appuntamenti". In scenari normali questo limite non dovrebbe essere raggiunto.
 
+**Caso reale (2026-12-18):** il limite e' stato raggiunto da un contatto con il tag 347 «S – NMV – Bassa Frequenza Messaggi» (Lucia Panariello, Portici). Per questo contatto i tag slot non venivano rimossi dopo l'appuntamento: probabilmente il percorso "Bassa Frequenza" della campagna Keap degli appuntamenti non arriva al goal "Rimuovi TAG aptN". Gli slot sono stati liberati a mano (vedi changelog 2026-12). Finche' la campagna non viene corretta, ogni contatto con il tag 347 accumula slot fino a bloccarsi.
+
 ---
 
 ## 11. XML-RPC deprecation risk
